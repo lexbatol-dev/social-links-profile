@@ -1,0 +1,85 @@
+/* Hello CSS! Kindly stop touching this line! */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+p,
+ul {
+    margin: 0;
+}
+
+:root {
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter-VariableFont_slnt_wght.woff2")
+        format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    line-height: 1.5;
+    background-color: var(--color-grey-900);
+    min-height: 100vh;
+    min-height: 100dvh;
+    min-height: 100svh;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: 1.5rem;
+}
+
+main {
+    width: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    outline: 2px dashed var(--color-green);
+}
+
+.profile-card {
+    width: 100%;
+    max-inline-size: 24rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 30rem;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-grey-800);
+    padding: 1.5rem;
+    outline: 2px dashed var(--color-green);
+}
+
+.profile-card h1 {
+    font-weight: 700;
+}
+
+.profile-card li {
+    font-weight: 600;
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
