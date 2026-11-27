@@ -47,7 +47,7 @@ Users should be able to:
 - **Flexbox axes:** `justify-content` only moves items when there is free space on the main axis. I removed one that did nothing by commenting rules out one at a time.
 - **Why `width: 100%` mattered on `main`:** `main` was shrinking to fit its content because its parent used `align-items: center`, so the card's percentage width was too small. Giving `main` a full width fixed it. I keep forgetting this!!
 - **Styling the `a`, not the `li`:** my buttons were styled on the `li`, so only the text was clickable. I moved the background, padding and radius onto the `a` with `display: block`, so the whole button is now the tap target.
-- **Focus states:** hover alone leaves out keyboard users, so I used `:focus-visible` too. The focus ring has to contrast with what is behind it, so I changed it to green after the dark grey one was almost invisible on the card.
+- **Focus states:** hover alone leaves out keyboard users, so I learned about and used `:focus-visible` too. The focus ring has to contrast with what is behind it, so I changed it to green after the previous dark grey I used was almost invisible on the card.
 - **Empty `alt`:** the name is right under the avatar, so I used an empty `alt=""` so screen readers don't read the name twice.
 - **`line-height` on headings:** my `h1` box was 36px tall for 24px text because of the inherited `1.5` line-height. Reducing a bit to 1.3 fixed the gap between the name and the location.
 - **Checking against the design:** I used a PerfectPixel overlay in DevTools and found the desktop card needs `2.5rem` padding, but the mobile one needs `1.5rem`. That is why there is one media query at 40rem.
@@ -56,8 +56,8 @@ Users should be able to:
 ### Continued development
 
 - I want to keep practicing CSS Flexbox more!
-- I want to really consider looking for a challenge that'll hlp me to practice CSS Grid
-- Practise more with `clamp()` and fluid sizing
+- I will also consider looking for a challenge that'll hlp me to practice CSS Grid earlier but I also don't want to rush into it as I am still trying to understand Flexbox well enough
+- Practicing with `clamp()` and fluid sizing is also on my list
 - `prefers-reduced-motion` handling for the transitions
 
 ### Useful resources
